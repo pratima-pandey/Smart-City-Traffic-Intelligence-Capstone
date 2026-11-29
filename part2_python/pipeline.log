@@ -1,0 +1,236 @@
+2026-11-29 22:38:49,741 | ERROR | __main__ | Input file not found: ../part1_data_analytics/sql/Metro_Interstate_Traffic_Volume.csv
+Traceback (most recent call last):
+  File "C:\Users\prati\pipeline.py", line 76, in load_data
+    df = pd.read_csv(file_path)
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\common.py", line 873, in get_handle
+    handle = open(
+        handle,
+    ...<3 lines>...
+        newline="",
+    )
+FileNotFoundError: [Errno 2] No such file or directory: '../part1_data_analytics/sql/Metro_Interstate_Traffic_Volume.csv'
+2026-11-29 22:38:49,747 | ERROR | __main__ | Pipeline execution failed.
+Traceback (most recent call last):
+  File "C:\Users\prati\pipeline.py", line 318, in main
+    df = load_data(
+        INPUT_FILE,
+        logger
+    )
+  File "C:\Users\prati\pipeline.py", line 76, in load_data
+    df = pd.read_csv(file_path)
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\common.py", line 873, in get_handle
+    handle = open(
+        handle,
+    ...<3 lines>...
+        newline="",
+    )
+FileNotFoundError: [Errno 2] No such file or directory: '../part1_data_analytics/sql/Metro_Interstate_Traffic_Volume.csv'
+2026-11-29 22:38:49,759 | ERROR | __main__ | Input file not found: ../part1_data_analytics/sql/Metro_Interstate_Traffic_Volume.csv
+Traceback (most recent call last):
+  File "C:\Users\prati\pipeline.py", line 76, in load_data
+    df = pd.read_csv(file_path)
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\common.py", line 873, in get_handle
+    handle = open(
+        handle,
+    ...<3 lines>...
+        newline="",
+    )
+FileNotFoundError: [Errno 2] No such file or directory: '../part1_data_analytics/sql/Metro_Interstate_Traffic_Volume.csv'
+2026-11-29 22:38:49,761 | ERROR | __main__ | Pipeline execution failed.
+Traceback (most recent call last):
+  File "C:\Users\prati\pipeline.py", line 318, in main
+    df = load_data(
+        INPUT_FILE,
+        logger
+    )
+  File "C:\Users\prati\pipeline.py", line 76, in load_data
+    df = pd.read_csv(file_path)
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\common.py", line 873, in get_handle
+    handle = open(
+        handle,
+    ...<3 lines>...
+        newline="",
+    )
+FileNotFoundError: [Errno 2] No such file or directory: '../part1_data_analytics/sql/Metro_Interstate_Traffic_Volume.csv'
+2026-11-29 22:40:39,146 | ERROR | __main__ | Input file not found: ../part1_data_analytics/sql/Metro_Interstate_Traffic_Volume.csv
+Traceback (most recent call last):
+  File "C:\Users\prati\pipeline.py", line 76, in load_data
+    df = pd.read_csv(file_path)
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\common.py", line 873, in get_handle
+    handle = open(
+        handle,
+    ...<3 lines>...
+        newline="",
+    )
+FileNotFoundError: [Errno 2] No such file or directory: '../part1_data_analytics/sql/Metro_Interstate_Traffic_Volume.csv'
+2026-11-29 22:40:39,149 | ERROR | __main__ | Pipeline execution failed.
+Traceback (most recent call last):
+  File "C:\Users\prati\pipeline.py", line 318, in main
+    df = load_data(
+        INPUT_FILE,
+        logger
+    )
+  File "C:\Users\prati\pipeline.py", line 76, in load_data
+    df = pd.read_csv(file_path)
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\prati\anaconda3\Lib\site-packages\pandas\io\common.py", line 873, in get_handle
+    handle = open(
+        handle,
+    ...<3 lines>...
+        newline="",
+    )
+FileNotFoundError: [Errno 2] No such file or directory: '../part1_data_analytics/sql/Metro_Interstate_Traffic_Volume.csv'
+2026-11-29 22:48:47,560 | INFO | __main__ | Raw file loaded successfully. Rows=48204, Columns=9
+2026-11-29 22:48:47,563 | INFO | __main__ | Schema validation successful.
+2026-11-29 22:48:47,570 | WARNING | __main__ | Holiday values imputed. Affected rows=48143
+2026-11-29 22:48:47,580 | INFO | __main__ | Weather descriptions standardized.
+2026-11-29 22:48:47,613 | WARNING | __main__ | Duplicate rows removed. Affected rows=17
+2026-11-29 22:48:47,630 | INFO | __main__ | Date validation completed.
+2026-11-29 22:48:47,677 | WARNING | __main__ | Temperature outliers imputed. Affected rows=10
+2026-11-29 22:48:47,724 | WARNING | __main__ | Rainfall outliers imputed. Affected rows=1
+2026-11-29 22:48:47,842 | INFO | __main__ | Cleaned dataset saved: traffic_cleaned.csv
+2026-11-29 22:48:47,843 | INFO | __main__ | Pipeline completed successfully.
+2026-11-29 23:31:36,746 | INFO | __main__ | Raw file loaded successfully. Rows=48204, Columns=9
+2026-11-29 23:31:36,748 | INFO | __main__ | Schema validation successful.
+2026-11-29 23:31:36,756 | WARNING | __main__ | Holiday values imputed. Affected rows=48143
+2026-11-29 23:31:36,767 | INFO | __main__ | Weather descriptions standardized.
+2026-11-29 23:31:36,819 | WARNING | __main__ | Duplicate rows removed. Affected rows=17
+2026-11-29 23:31:36,838 | INFO | __main__ | Date validation completed.
+2026-11-29 23:31:36,918 | WARNING | __main__ | Temperature outliers imputed. Affected rows=10
+2026-11-29 23:31:36,991 | WARNING | __main__ | Rainfall outliers imputed. Affected rows=1
+2026-11-29 23:31:37,252 | INFO | __main__ | Cleaned dataset saved: traffic_cleaned.csv
+2026-11-29 23:31:37,253 | INFO | __main__ | Final dataset shape: (48187, 9)
+2026-11-29 23:31:37,255 | INFO | __main__ | Pipeline completed successfully.
+2026-11-29 23:34:52,065 | INFO | Feature engineering input loaded. Shape=(48187, 9)
+2026-11-29 23:34:53,018 | INFO | Featured dataset saved. Shape=(48187, 35)
+2026-11-29 23:34:53,018 | INFO | Feature engineering completed successfully.
+2026-11-29 23:36:14,511 | INFO | Feature engineering input loaded. Shape=(48187, 9)
+2026-11-29 23:36:15,163 | INFO | Featured dataset saved. Shape=(48187, 35)
+2026-11-29 23:36:15,163 | INFO | Feature engineering completed successfully.
+2026-11-29 23:44:52,506 | INFO | __main__ | Raw file loaded successfully. Rows=48204, Columns=9
+2026-11-29 23:44:52,507 | INFO | __main__ | Schema validation successful.
+2026-11-29 23:44:52,512 | WARNING | __main__ | Holiday values imputed. Affected rows=48143
+2026-11-29 23:44:52,521 | INFO | __main__ | Weather descriptions standardized.
+2026-11-29 23:44:52,563 | WARNING | __main__ | Duplicate rows removed. Affected rows=17
+2026-11-29 23:44:52,582 | INFO | __main__ | Date validation completed.
+2026-11-29 23:44:52,659 | WARNING | __main__ | Temperature outliers imputed. Affected rows=10
+2026-11-29 23:44:52,747 | WARNING | __main__ | Rainfall outliers imputed. Affected rows=1
+2026-11-29 23:44:52,974 | INFO | __main__ | Cleaned dataset saved: traffic_cleaned.csv
+2026-11-29 23:44:52,976 | INFO | __main__ | Final dataset shape: (48187, 9)
+2026-11-29 23:44:52,977 | INFO | __main__ | Pipeline completed successfully.
+2026-11-29 23:45:34,296 | INFO | Feature engineering input loaded. Shape=(48187, 9)
+2026-11-29 23:45:35,043 | INFO | Featured dataset saved. Shape=(48187, 35)
+2026-11-29 23:45:35,044 | INFO | Feature engineering completed successfully.
+2026-11-29 23:51:57,232 | INFO | Visualization dataset loaded. Shape=(48187, 35)
+2026-11-29 23:51:57,970 | INFO | Saved: traffic_by_hour.png
+2026-11-29 23:51:58,355 | INFO | Saved: weekday_vs_weekend.png
+2026-11-29 23:52:00,908 | INFO | Saved: temp_vs_traffic.png
+2026-11-29 23:52:01,531 | INFO | Saved: traffic_distribution.png
+2026-11-29 23:52:01,532 | INFO | Visualizations completed successfully.
+2026-11-29 23:52:34,691 | INFO | Visualization dataset loaded. Shape=(48187, 35)
+2026-11-29 23:52:35,511 | INFO | Saved: traffic_by_hour.png
+2026-11-29 23:52:35,918 | INFO | Saved: weekday_vs_weekend.png
+2026-11-29 23:52:38,804 | INFO | Saved: temp_vs_traffic.png
+2026-11-29 23:52:39,541 | INFO | Saved: traffic_distribution.png
+2026-11-29 23:52:39,541 | INFO | Visualizations completed successfully.
