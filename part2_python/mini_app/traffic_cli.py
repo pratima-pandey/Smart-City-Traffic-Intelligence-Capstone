@@ -15,6 +15,8 @@ Commands:
 
 import pandas as pd
 import argparse
+import logging
+
 from pathlib import Path
 
 # =====================================================
@@ -30,9 +32,28 @@ DATA_FILE = (
     BASE_DIR.parent / "traffic_featured.csv"
 )
 
+# Fallback for Google Colab testing
 if not DATA_FILE.exists():
     DATA_FILE = BASE_DIR / "traffic_featured.csv"
 
+LOG_FILE = (
+    BASE_DIR.parent / "pipeline.log"
+)
+
+if not LOG_FILE.parent.exists():
+    LOG_FILE = BASE_DIR / "pipeline.log"
+
+# =====================================================
+# LOGGING
+# =====================================================
+
+logging.basicConfig(
+    filename=LOG_FILE,
+    level=logging.INFO,
+    format="%(asctime)s | %(levelname)s | %(message)s"
+)
+
+logger = logging.getLogger(__name__)
 
 # =====================================================
 # LOAD DATA
@@ -44,6 +65,10 @@ def load_data():
 
     df["date_time"] = pd.to_datetime(
         df["date_time"]
+    )
+
+    logger.info(
+        f"CLI dataset loaded. Shape={df.shape}"
     )
 
     return df
@@ -70,6 +95,11 @@ def traffic_on_date(df, selected_date):
             f"\nNo data found for {selected_date}"
         )
 
+        logger.warning(
+            f"traffic-on-date executed | "
+            f"date={selected_date} | no records found"
+        )
+
         return
 
     avg_traffic = (
@@ -89,6 +119,13 @@ def traffic_on_date(df, selected_date):
 
     print(
         f"Average Traffic: {avg_traffic:.2f}"
+    )
+
+    logger.info(
+        f"traffic-on-date executed | "
+        f"date={selected_date} | "
+        f"records={len(filtered)} | "
+        f"avg_traffic={avg_traffic:.2f}"
     )
 
 
@@ -124,6 +161,12 @@ def weekday_vs_weekend(df):
     print(
         f"Difference : "
         f"{weekday_avg - weekend_avg:.2f}"
+    )
+
+    logger.info(
+        f"weekday-vs-weekend executed | "
+        f"weekday={weekday_avg:.2f} | "
+        f"weekend={weekend_avg:.2f}"
     )
 
 
@@ -164,6 +207,12 @@ def recommend_travel_time(df):
         f"{best_hour['traffic_volume']:.2f}"
     )
 
+    logger.info(
+        f"recommend-travel-time executed | "
+        f"best_hour={int(best_hour['hour'])} | "
+        f"avg_traffic={best_hour['traffic_volume']:.2f}"
+    )
+
 
 # =====================================================
 # COMMAND 4
@@ -191,6 +240,10 @@ def weather_impact(df):
         summary.round(2)
     )
 
+    logger.info(
+        "weather-impact executed"
+    )
+
 
 # =====================================================
 # MAIN
@@ -212,6 +265,10 @@ def main():
     )
 
     args = parser.parse_args()
+
+    logger.info(
+        f"CLI command received: {args.command}"
+    )
 
     df = load_data()
 
@@ -246,6 +303,10 @@ def main():
 
         print(
             "\nUnknown command."
+        )
+
+        logger.warning(
+            f"Unknown command received: {args.command}"
         )
 
 

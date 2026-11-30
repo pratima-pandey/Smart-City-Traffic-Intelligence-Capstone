@@ -1,5 +1,4 @@
 -- =====================================================
--- File: create_database.sql
 -- Purpose: Load Metro Interstate Traffic dataset into SQLite
 -- =====================================================
 
