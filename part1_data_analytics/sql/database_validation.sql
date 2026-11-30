@@ -1,6 +1,6 @@
 -- =====================================================
 -- File: database_validation.sql
--- To Validate successful load
+-- Purpose: Validate successful load
 -- =====================================================
 
 -- Row count

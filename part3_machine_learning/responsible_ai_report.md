@@ -1,0 +1,6 @@
+- Purpose of the system
+- Dataset description
+- Potential bias risks
+- Fairness considerations
+- Model limitations
+- Human oversight recommendations
