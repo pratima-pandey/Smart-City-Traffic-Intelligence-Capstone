@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+models/*.pkl
+
+*.log
+
+.env
+
+models/random_forest_regressor.pkl

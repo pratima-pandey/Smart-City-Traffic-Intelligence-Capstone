@@ -379,3 +379,13 @@ are the strongest drivers of traffic patterns.
 Key conclusion:
 
 > Traffic
+
+## Missing Model Artifact
+
+The Random Forest Regressor model artifact
+(random_forest_regressor.pkl) exceeds GitHub
+file-size limits.
+
+To regenerate:
+
+python regression.py
